@@ -33,5 +33,8 @@ Welcome to the Cognixia wiki!
 * You can also delete the branch from the remote repository by using git push origin --delete (name of branch)
 
 # 5. Demonstrating git fetch and git pull
+* make a local directory
+* clone the remote repository
+* after the connection is established and there are changes on the remote repository that are not on the local machine, you need to either pull or fetch them
 * you can use the command git fetch to retrieve the updated files from the repository
 * you can also use the command git pull to retrieve the changes made in the repository
