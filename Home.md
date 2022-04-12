@@ -19,22 +19,22 @@ Welcome to the Cognixia wiki!
 * Give the password if asked
 * Use the command ssh -T gig@github.com to confirm user authentication
 
-# 3. forking; fork my repo make the changes and create a pull request
+# 3. Forking; Fork my Repo Make the Changes and Create a Pull Request
 
 * Go to a public repository and press fork on the top right
 * Create a name for the forked repository
 * Then go pull request tab and make a pull request for certain files or the entire repository
 
-# 4. setup upstream branches
+# 4. Setup Upstream Branches
 
-* create a local branch by using git branch (name of the file) that matches a repository that you have or that you want to create one
-* use git push -u origin (name of git branch)
-* you can check if the repositories are the same through git switch (name of the branch)
+* Create a local branch by using git branch (name of the file) that matches a repository that you have or that you want to create one
+* Use git push -u origin (name of git branch)
+* You can check if the repositories are the same through git switch (name of the branch)
 * You can also delete the branch from the remote repository by using git push origin --delete (name of branch)
 
-# 5. Demonstrating git fetch and git pull
-* make a local directory
-* clone the remote repository
-* after the connection is established and there are changes on the remote repository that are not on the local machine, you need to either pull or fetch them
-* you can use the command git fetch to retrieve the updated files from the repository
-* you can also use the command git pull to retrieve the changes made in the repository
+# 5. Demonstrating Git Fetch and Git Pull
+* Make a local directory
+* Clone the remote repository
+* After the connection is established and there are changes on the remote repository that are not on the local machine, you need to either pull or fetch them
+* You can use the command git fetch to retrieve the updated files from the repository
+* You can also use the command git pull to retrieve the changes made in the repository
