@@ -38,3 +38,19 @@ Welcome to the Cognixia wiki!
 * After the connection is established and there are changes on the remote repository that are not on the local machine, you need to either pull or fetch them
 * You can use the command git fetch to retrieve the updated files from the repository
 * You can also use the command git pull to retrieve the changes made in the repository
+
+# 6. Topics about Jenkins
+* Creating a job
+* Configuration a job
+* Building a job
+* Built in node
+* Locating the workspace on the local machine
+* Periodically build
+* Linking to a Github repository
+* Looking at console outputs
+* Webhooks
+* Upstream and downstream
+* Project matrix permissions
+* User permissions
+* Adding or deleting a user
+
