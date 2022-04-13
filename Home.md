@@ -41,16 +41,18 @@ Welcome to the Cognixia wiki!
 
 # 6. Topics about Jenkins
 * Creating a job
-* Configuration a job
+* Configuring a job
 * Building a job
 * Built in node
 * Locating the workspace on the local machine
 * Periodically build
 * Linking to a Github repository
 * Looking at console outputs
-* Webhooks
+* Github Webhooks
+* Jenkin plugins
 * Upstream and downstream
-* Project matrix permissions
+* Matrix based security
+* Project matrix security
+* Project based security
 * User permissions
 * Adding or deleting a user
-
