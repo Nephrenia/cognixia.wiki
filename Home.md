@@ -40,6 +40,7 @@ Welcome to the Cognixia wiki!
 * You can also use the command git pull to retrieve the changes made in the repository
 
 # 6. Topics about Jenkins
+* Installing Jenkins and configuring Jenkins
 * Creating a job
 * Configuring a job
 * Building a job
